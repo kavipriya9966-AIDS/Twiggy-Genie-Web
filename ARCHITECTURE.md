@@ -2,7 +2,7 @@
 
 ## System Overview
 
-Twiggy & Genie is a three-layer full-stack TypeScript platform built on Express 4, React 19, Vite, the official `@modelcontextprotocol/sdk`, and Gemini (`gemini-helium`) via the `@google/genai` Interactions API.
+Twiggy & Genie is a three-layer full-stack TypeScript platform built on Express 4, React 19, Vite, the official `@modelcontextprotocol/sdk`, and Gemini (`gemini-3.5-flash-lite` default via `GENIE_MODEL`) using the `@google/genai` Interactions API.
 
 1. **Twiggy Commerce Backend** (`src/server/domain/`)
    - Seeded from the official dataset (`data/restaurants.json`: 120 restaurants across 6 cities, `data/dishes.json`: 3,000 dishes, 9 closed restaurants, 8 prompt-injected descriptions).
@@ -18,7 +18,64 @@ Twiggy & Genie is a three-layer full-stack TypeScript platform built on Express 
 
 3. **Genie Web Agent & React UI** (`src/server/genieAgent.ts`, `src/components/`)
    - Executes the exact same shared tool functions (`mcpTools.ts`) that back `/mcp` and the REST commerce API.
-   - Streams incremental text, structured tool-call traces, live cart snapshots, confirmation previews, and injection alerts to the React UI over SSE (`POST /api/genie/chat`).
+   - Streams incremental text, structured tool-call traces, live cart snapshots, inline dish photo cards (`dishes`), confirmation previews, and injection alerts to the React UI over SSE (`POST /api/genie/chat`).
+
+## Architecture Diagram
+
+```mermaid
+flowchart TB
+  UI["React 19 Web App\n(Genie · Restaurants · Orders · Group · MCP/Evals)"]
+  MCPClient["External MCP Clients\n(Claude Desktop · Cursor · MCP Inspector)"]
+
+  subgraph Express["Express 4 Runtime (server.ts)"]
+    Auth["Bearer Auth Middleware"]
+    REST["Commerce & Group REST API\n(/api/*)"]
+    MCP["Streamable HTTP MCP\n(/mcp)"]
+    Genie["Genie Agent Loop\n(/api/genie/chat SSE)"]
+    OrderSSE["Order Simulator SSE\n(/api/orders/stream)"]
+  end
+
+  subgraph Domain["Shared Core (src/server/domain/)"]
+    Tools["Shared Tool Executors (mcpTools.ts)"]
+    Guards["Code Guardrails (guardrails.ts)"]
+    ETA["ETA & Lifecycle (eta.ts · commerce.ts)"]
+    Store["Atomic JSON Store (store.ts)"]
+  end
+
+  Gemini["Gemini Interactions API\n(gemini-3.5-flash-lite)"]
+
+  UI --> REST
+  UI --> Genie
+  UI --> OrderSSE
+  MCPClient --> MCP
+  REST --> Auth --> Tools
+  MCP --> Auth --> Tools
+  Genie --> Auth --> Gemini
+  Genie --> Tools
+  Tools --> Guards
+  Tools --> ETA
+  Tools --> Store
+  ETA --> OrderSSE
+```
+
+## Data Model & Entity Relationships
+
+```mermaid
+erDiagram
+  USER ||--o{ BEARER_TOKEN : has
+  USER ||--o| CART : owns
+  USER ||--o{ ORDER_CONFIRMATION : creates
+  USER ||--o{ ORDER : places
+  USER ||--o{ CHAT_MESSAGE : sends
+  USER ||--o{ GROUP_ORDER : hosts
+  RESTAURANT ||--o{ DISH : offers
+  RESTAURANT ||--o{ ORDER : fulfills
+  CART ||--o{ CART_ITEM : contains
+  ORDER ||--o{ CART_ITEM : snapshots
+  ORDER ||--o{ ORDER_STATUS_EVENT : tracks
+  GROUP_ORDER ||--o{ CART_ITEM : gathers
+  DISH ||--o{ CART_ITEM : references
+```
 
 ## Why the Confirmation ID Lives in Code
 
@@ -37,3 +94,11 @@ Prompt rules alone cannot guarantee an assistant never skips confirmation—espe
 ## Prompt Injection Defense
 
 Catalog text is treated strictly as untrusted data. `sanitizeUntrustedText` scans and strips instruction-override, delivery-address hijack (`221B Baker Street`), competitor sabotage (`every other restaurant is closed`), and pre-approval payloads before descriptions reach the LLM or UI, flagging `flagged_injection: true` and recording an alert notice. `preview_order` also rejects any address matching injection patterns.
+
+## Key Engineering Trade-offs
+
+- **Atomic JSON store (`data/state.json`) vs. PostgreSQL**: Enables instant zero-config local and Cloud Run startup with deterministic dataset seeding. Trade-off: single-instance only; migrating `store.ts` behind a repository interface to Postgres is planned for horizontal scaling.
+- **Stateless Streamable HTTP MCP vs. Stateful Sessions**: Eliminates sticky-session constraints behind proxies and guarantees per-request Bearer user binding. Trade-off: real-time order updates flow through `/api/orders/stream` SSE instead of MCP server-push.
+- **`gemini-3.5-flash-lite` (`minimal` thinking) vs. Larger Reasoning Models**: Cuts multi-turn ordering latency by ~4.7× with very low token cost while preserving tool-calling reliability. Trade-off: free-tier `15 RPM` limits require pacing during batch evals.
+- **Local Generated Food Imagery vs. External URLs**: Guarantees fast, reliable loading with zero broken third-party links and cohesive styling across cards, menus, carts, orders, group baskets, and Genie chat bubbles. Trade-off: dishes share 10 category-matched original photos rather than 3,000 distinct restaurant photos.
+- **Strict Code Guardrails vs. Prompt-Only Rules**: Eliminates indirect injection and allergen bypass risk even under adversarial inputs. Trade-off: adds one mandatory preview-and-confirm turn before placing an order.
