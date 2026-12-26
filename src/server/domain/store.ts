@@ -219,6 +219,8 @@ class TwiggyStore {
       },
     ];
 
+    // Synthetic sandbox demo password (override via DEMO_USER_PASSWORD env var)
+    const demoPassword = process.env.DEMO_USER_PASSWORD || 'TwiggyDemo2026!';
     let changed = false;
     for (const p of personas) {
       if (!this.state.users[p.id]) {
@@ -229,7 +231,7 @@ class TwiggyStore {
           lng: coords.lng,
           language_preference: 'en',
           created_at: new Date().toISOString(),
-          password_hash: hashPassword(crypto.randomBytes(24).toString('hex')),
+          password_hash: hashPassword(demoPassword),
         };
         changed = true;
       }

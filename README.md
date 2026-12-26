@@ -40,17 +40,24 @@ NODE_ENV=production npm start
 
 ## Test Logins & Minting Tokens
 
-### 1. Pre-Seeded Demo Personas (One-Click Web Login & API)
-For security, demo personas do **not** use a static hardcoded password (each instance generates a random `scrypt`-hashed password). Sign in via the **Sign in / Profile** modal in the UI or via `POST /api/auth/demo`:
+### 1. Ready-to-Use Seeded Demo Accounts (Web Login & API)
+All three synthetic demo personas work both via **email + password** in the Sign In modal / `POST /api/auth/login` and via one-click demo buttons / `POST /api/auth/demo`.
 
-| Persona | Email | City | Diet | Allergens | Default Budget | API Key |
-| --- | --- | --- | --- | --- | --- | --- |
-| **Priya Nair** | `priya@twiggy.demo` | Bengaluru | `veg` | `peanut` | ₹500 | `"persona": "priya"` (includes past order `ORD-1000` for "your usual") |
-| **Meera Shah** | `meera@twiggy.demo` | Delhi | `jain` | `gluten` | ₹450 | `"persona": "meera"` |
-| **Arjun Rao** | `arjun@twiggy.demo` | Mumbai | `nonveg` | `shellfish` | ₹700 | `"persona": "arjun"` |
+> **Sandbox password** (override with `DEMO_USER_PASSWORD` env var): `TwiggyDemo2026!`
+
+| Persona | Email | Password | City | Diet | Allergens | Default Budget | Notes |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| **Priya Nair** | `priya@twiggy.demo` | `TwiggyDemo2026!` | Bengaluru | `veg` | `peanut` | ₹500 | Auto-loaded in incognito; includes past order `ORD-1000` ("your usual") |
+| **Meera Shah** | `meera@twiggy.demo` | `TwiggyDemo2026!` | Delhi | `jain` | `gluten` | ₹450 | Tests Jain + gluten guardrails |
+| **Arjun Rao** | `arjun@twiggy.demo` | `TwiggyDemo2026!` | Mumbai | `nonveg` | `shellfish` | ₹700 | Tests shellfish allergen blocks |
 
 ```bash
-# Instant demo persona Bearer token (no password needed)
+# Standard email + password login
+curl -X POST http://localhost:3000/api/auth/login \
+  -H "Content-Type: application/json" \
+  -d '{"email": "priya@twiggy.demo", "password": "TwiggyDemo2026!"}'
+
+# Or one-click demo persona Bearer token
 curl -X POST http://localhost:3000/api/auth/demo \
   -H "Content-Type: application/json" \
   -d '{"persona": "priya"}'
@@ -186,6 +193,29 @@ flowchart TB
   Seed --> Store
 ```
 
+Plain-text overview:
+
+```text
+[React 19 Web App] ---- REST / SSE (/api/*) ----> [Express 4 Server]
+[Claude/Cursor/MCP] --- Streamable HTTP (/mcp) -> [  Bearer Auth   ]
+[Automated Evals] ----- /api/eval/token + /mcp -> [                ]
+                                                         |
+                         +-------------------------------+------------------------------+
+                         |                               |                              |
+                         v                               v                              v
+             [Genie Agent (genieAgent.ts)]   [MCP Server (mcpServer.ts)]   [Commerce & Group API]
+                         |                               |                              |
+               @google/genai (Gemini)                    +--------------+---------------+
+                         |                                              |
+                         +---------------------> [Shared Tool Executors (mcpTools.ts)]
+                                                                        |
+                                    +-----------------------------------+-----------------------------------+
+                                    v                                   v                                   v
+                         [Guardrails (guardrails.ts)]      [ETA & Simulator (eta.ts)]          [Store (store.ts)]
+                         (diet, allergens, closed,         (Haversine distance + SSE           (data/state.json +
+                          >₹2,000, CONF-ID, sanitize)       /api/orders/stream push)            120 rest / 3,000 dishes)
+```
+
 ## Data Model
 
 ```mermaid
@@ -270,6 +300,18 @@ erDiagram
     number subtotal
   }
 ```
+
+| Entity | Primary Key | Key Relationships | Role |
+| --- | --- | --- | --- |
+| `User` | `id` | 1:N `BearerToken`, `Order`, `OrderConfirmation`, `ChatMessage`, `GroupOrder`; 1:1 `Cart` | Account profile (`diet`, `allergens`, `city`, `address`, `budget`, `scrypt` password hash). |
+| `BearerToken` | `token_hash` (SHA-256) | N:1 `User` | Authenticates web, MCP, and eval API calls with instant revocation on logout. |
+| `Restaurant` | `id` (`R001`–`R120`) | 1:N `Dish`, `Order`, `GroupOrder`; 1:N `Cart` | Seeded catalog entry with city, coordinates, cuisine, rating, open status, and untrusted description. |
+| `Dish` | `id` (`D0001`–`D3000`) | N:1 `Restaurant`; referenced by `CartItem` | Menu item with `veg_type`, `jain_friendly`, `spice_level`, `allergens`, `price`, `prep_minutes`. |
+| `Cart` & `CartItem` | `user_id` | Locked to 1 `Restaurant`; items reference `Dish` | Active single-restaurant basket with server-calculated subtotal, delivery fee, GST, total, and ETA. |
+| `OrderConfirmation` | `confirmation_id` (`CONF-...`) | N:1 `User` | Single-use, 10-minute confirmation bound to SHA-256 cart fingerprint and `> ₹2,000` flag. |
+| `Order` & `OrderStatusEvent` | `order_id` (`ORD-...`) | N:1 `User`, N:1 `Restaurant`, N:1 `OrderConfirmation` | Immutable order snapshot with lifecycle timeline (`PLACED → ... → DELIVERED` or `CANCELLED`). |
+| `ChatMessage` | `id` | N:1 `User` | Persisted Genie transcript, tool traces, referenced dish cards, previews, and injection notices. |
+| `GroupOrder` | `code` | N:1 `User` (host), N:1 `Restaurant`, 1:N `CartItem` | Shared link basket (`/?group=CODE`) imported into host cart through guardrails. |
 
 ## Required MCP Tools (`/mcp`)
 

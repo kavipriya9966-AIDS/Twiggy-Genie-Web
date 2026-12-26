@@ -58,6 +58,21 @@ flowchart TB
   ETA --> OrderSSE
 ```
 
+```text
+[React 19 Web App] ---- /api/* + SSE -----------> [Express 4 Server + Bearer Auth]
+[External MCP Client] - /mcp (Streamable HTTP) -> [  (server.ts / mcpServer.ts)  ]
+                                                               |
+                        +--------------------------------------+--------------------------------------+
+                        v                                      v                                      v
+              [Genie Agent + Gemini]                 [Shared MCP Tool Executors]            [Order SSE Simulator]
+               (genieAgent.ts)                            (mcpTools.ts)                      (/api/orders/stream)
+                                                               |
+                              +--------------------------------+--------------------------------+
+                              v                                v                                v
+                 [Guardrails (guardrails.ts)]          [ETA (eta.ts)]                  [Store (store.ts)]
+                 (diet/allergen/closed/>₹2k/CONF)      (Haversine + prep)              (data/state.json + seed)
+```
+
 ## Data Model & Entity Relationships
 
 ```mermaid
@@ -76,6 +91,17 @@ erDiagram
   GROUP_ORDER ||--o{ CART_ITEM : gathers
   DISH ||--o{ CART_ITEM : references
 ```
+
+| Entity | PK | Foreign Keys / Cardinality | Notes |
+| --- | --- | --- | --- |
+| `User` | `id` | 1:N tokens, orders, confirmations, messages, groups; 1:1 cart | `scrypt` password hash + diet/allergens/budget/address. |
+| `BearerToken` | `token_hash` | N:1 `User` | SHA-256 digest only; raw token returned once on login/mint. |
+| `Restaurant` | `id` | 1:N `Dish`, `Order`, `GroupOrder` | 120 seeded records (9 closed, 8 prompt-injected). |
+| `Dish` | `id` | N:1 `Restaurant` | 3,000 seeded records with diet, Jain, spice, allergen tags. |
+| `Cart` | `user_id` | 1:1 `User`, N:1 `Restaurant`, 1:N `CartItem` | Single-restaurant lock with computed fee, GST, total, ETA. |
+| `OrderConfirmation` | `confirmation_id` | N:1 `User` | Single-use 10-min TTL bound to SHA-256 cart fingerprint. |
+| `Order` | `order_id` | N:1 `User`, `Restaurant`, `OrderConfirmation` | Immutable snapshot + `OrderStatusEvent` history. |
+| `GroupOrder` | `code` | N:1 `User` (host), `Restaurant`, 1:N `CartItem` | Shared link basket imported via guardrail checks. |
 
 ## Why the Confirmation ID Lives in Code
 
