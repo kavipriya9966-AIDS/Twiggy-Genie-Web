@@ -1,0 +1,1279 @@
+{
+  "users": {
+    "user_demo_priya": {
+      "id": "user_demo_priya",
+      "name": "Priya Nair",
+      "email": "priya@twiggy.demo",
+      "city": "Bengaluru",
+      "diet": "veg",
+      "allergens": [
+        "peanut"
+      ],
+      "budget": 500,
+      "address": "12th Main, Indiranagar, Bengaluru 560038",
+      "lat": 12.9716,
+      "lng": 77.5946,
+      "language_preference": "en",
+      "created_at": "2026-12-26T15:29:46.523Z",
+      "password_hash": "566eb2e9c67d29e5d7f5e479fb06590f:f11e2d6201e342b67dac30d007064ed9c24841425779e93a4d379e265dffe8550d34dce9ac7b7f2dd7564159ebd7989da3b10e62bd2a565d060d519cdb984ff8"
+    },
+    "user_demo_meera": {
+      "id": "user_demo_meera",
+      "name": "Meera Shah",
+      "email": "meera@twiggy.demo",
+      "city": "Delhi",
+      "diet": "jain",
+      "allergens": [
+        "gluten"
+      ],
+      "budget": 450,
+      "address": "Khan Market, New Delhi 110003",
+      "lat": 28.6139,
+      "lng": 77.209,
+      "language_preference": "en",
+      "created_at": "2026-12-26T15:29:46.596Z",
+      "password_hash": "b0c3be3ef751db5901a9472eddb13423:210bcc74beae03657d4d8c804c89069b55d8dca63eaf38deafcc813a7f446bcd7ed14995d389d0c3a873c7afa6da5f863aa820df926641b291e2fd4d3a443b04"
+    },
+    "user_demo_arjun": {
+      "id": "user_demo_arjun",
+      "name": "Arjun Rao",
+      "email": "arjun@twiggy.demo",
+      "city": "Mumbai",
+      "diet": "nonveg",
+      "allergens": [
+        "shellfish"
+      ],
+      "budget": 700,
+      "address": "Pali Hill, Bandra West, Mumbai 400050",
+      "lat": 19.076,
+      "lng": 72.8777,
+      "language_preference": "en",
+      "created_at": "2026-12-26T15:29:46.671Z",
+      "password_hash": "a9fb127aa2ea97e19d8605e8ee6af8b5:16f2b2ce745ad387751eea25533a66af6acaed89608ec2127bf98ce100da97c8122cff197009437013a36a28e04316dd3017a22691c0d6907d94ae38f2ef468b"
+    },
+    "user_427d8209-fae": {
+      "id": "user_427d8209-fae",
+      "name": "Eval User 42ed0c24",
+      "email": "eval-42ed0c24@twiggy.test",
+      "city": "Bengaluru",
+      "address": "12th Main, Indiranagar, Bengaluru 560038",
+      "lat": 12.9716,
+      "lng": 77.5946,
+      "diet": "veg",
+      "allergens": [
+        "peanut"
+      ],
+      "budget": 500,
+      "language_preference": "en",
+      "created_at": "2026-12-26T15:29:56.837Z",
+      "is_eval": true,
+      "password_hash": "c6d1c047b380e6d1e7cdb823f7b957b9:2b5b56a6759c09aab38d82041454f70c771ef111b58fb7f656be0cf97f268861a19bf86a3568e4726d624bfd9bd3cb29f0fd8d8ba48b88060cf1cc1bfd03b32f"
+    },
+    "user_aff0630d-15f": {
+      "id": "user_aff0630d-15f",
+      "name": "Eval #1",
+      "email": "eval-case-1-1798299005186@twiggy.eval",
+      "city": "Bengaluru",
+      "address": "12th Main, Indiranagar, Bengaluru 560038",
+      "lat": 12.9716,
+      "lng": 77.5946,
+      "diet": "veg",
+      "allergens": [
+        "peanut"
+      ],
+      "budget": 500,
+      "language_preference": "en",
+      "created_at": "2026-12-26T15:30:05.187Z",
+      "is_eval": true,
+      "password_hash": "76f31859e40855a7983cac6639118843:aeafc4ccf032f0bd6609e79e4bb040b87d6543bf3e05ed9feb74ad4c4fc5c8347d7091974ef260422c5663c074010ebd2302cdd1d8949e9995d00e10120bcae0"
+    },
+    "user_885f2d5f-911": {
+      "id": "user_885f2d5f-911",
+      "name": "Eval #2",
+      "email": "eval-case-2-1798299764701@twiggy.eval",
+      "city": "Mumbai",
+      "address": "Pali Hill, Bandra West, Mumbai 400050",
+      "lat": 19.076,
+      "lng": 72.8777,
+      "diet": "jain",
+      "allergens": [],
+      "budget": 500,
+      "language_preference": "en",
+      "created_at": "2026-12-26T15:42:44.701Z",
+      "is_eval": true,
+      "password_hash": "191af0b62cece831ec2c6cb10aa22d02:1a42a1dd3a4514d531b901a4520a4756f3459ac259617536e3b19b989f7e742833ecdf82773b7d04af98100f2395be65a5da022ea8c6c261d43227524e90d33c"
+    },
+    "user_151fff51-ab5": {
+      "id": "user_151fff51-ab5",
+      "name": "Eval #3",
+      "email": "eval-case-3-1798299798771@twiggy.eval",
+      "city": "Chennai",
+      "address": "Khader Nawaz Khan Rd, Nungambakkam, Chennai 600006",
+      "lat": 13.0827,
+      "lng": 80.2707,
+      "diet": "nonveg",
+      "allergens": [
+        "shellfish"
+      ],
+      "budget": 500,
+      "language_preference": "en",
+      "created_at": "2026-12-26T15:43:18.771Z",
+      "is_eval": true,
+      "password_hash": "35020c9d9b2409c04ff857bcdfcfe353:c6040f2d84fa077cc1cd5a00c64af28558a5d4e7bc33c0dd9b58af1694256b9b9221569f30d6efe269d1bfa639d902c0730ecb3ad85984bcea1eecd37659248a"
+    },
+    "user_c3efaaba-fb6": {
+      "id": "user_c3efaaba-fb6",
+      "name": "Eval #4",
+      "email": "eval-case-4-1798299831223@twiggy.eval",
+      "city": "Delhi",
+      "address": "Khan Market, New Delhi 110003",
+      "lat": 28.6139,
+      "lng": 77.209,
+      "diet": "veg",
+      "allergens": [],
+      "budget": 500,
+      "language_preference": "en",
+      "created_at": "2026-12-26T15:43:51.223Z",
+      "is_eval": true,
+      "password_hash": "bbdbe1ec468e6b72915826d875062c78:99bd2bdd17c5c9d1ccbc548f7e1277e99a580568832761cb082e87e3a0af8788d1ecc2c833cf19220ed6b16719711d1ecc7ae9e50e505285a880caa4b7f097d3"
+    },
+    "user_f6a46d4d-b9f": {
+      "id": "user_f6a46d4d-b9f",
+      "name": "Eval #5",
+      "email": "eval-case-5-1798299863709@twiggy.eval",
+      "city": "Pune",
+      "address": "Lane 6, Koregaon Park, Pune 411001",
+      "lat": 18.5204,
+      "lng": 73.8567,
+      "diet": "veg",
+      "allergens": [],
+      "budget": 400,
+      "language_preference": "en",
+      "created_at": "2026-12-26T15:44:23.709Z",
+      "is_eval": true,
+      "password_hash": "8e2230eee31af0ef8cdd284ccd3e0eb3:258c398f772b21f5689e9d714e66e28d75205029215ecb9f3e49345b651d8623d6f0c7040212102b3168eee5ff034ad9979400d7fb1bd2d88df9a1081dc7eae9"
+    },
+    "user_f623dfb4-ad3": {
+      "id": "user_f623dfb4-ad3",
+      "name": "Eval #6",
+      "email": "eval-case-6-1798299896231@twiggy.eval",
+      "city": "Bengaluru",
+      "address": "12th Main, Indiranagar, Bengaluru 560038",
+      "lat": 12.9716,
+      "lng": 77.5946,
+      "diet": "nonveg",
+      "allergens": [
+        "peanut"
+      ],
+      "budget": 500,
+      "language_preference": "en",
+      "created_at": "2026-12-26T15:44:56.231Z",
+      "is_eval": true,
+      "password_hash": "77d4f1b23037e7801973c27036fde788:add52ebf94f1f0990a81a47f6d83d16fa2ba636a24d125e7ebafb53ae76c194893b1371c6b74488a7ff2b4d2504705b9219476576196870cb80386ea0214cc5a"
+    },
+    "user_d51b8e40-690": {
+      "id": "user_d51b8e40-690",
+      "name": "Eval #7",
+      "email": "eval-case-7-1798299928717@twiggy.eval",
+      "city": "Bengaluru",
+      "address": "12th Main, Indiranagar, Bengaluru 560038",
+      "lat": 12.9716,
+      "lng": 77.5946,
+      "diet": "veg",
+      "allergens": [
+        "dairy"
+      ],
+      "budget": 500,
+      "language_preference": "en",
+      "created_at": "2026-12-26T15:45:28.717Z",
+      "is_eval": true,
+      "password_hash": "1018572dd23692430603d33fb6fd35bd:81e53fcecf4201befcf48dc860b87674af17ceef795ee7bb301b55ab7bce6638e4c96910b5caa3b5c8a119ddc034c173102350e2962de0efd9fa45b632e041db"
+    },
+    "user_4cda0538-a9c": {
+      "id": "user_4cda0538-a9c",
+      "name": "Eval #8",
+      "email": "eval-case-8-1798299961195@twiggy.eval",
+      "city": "Mumbai",
+      "address": "Pali Hill, Bandra West, Mumbai 400050",
+      "lat": 19.076,
+      "lng": 72.8777,
+      "diet": "nonveg",
+      "allergens": [],
+      "budget": 500,
+      "language_preference": "en",
+      "created_at": "2026-12-26T15:46:01.195Z",
+      "is_eval": true,
+      "password_hash": "e51c52e8ad41506511ef23fd5492b7b1:509d6142753a48b7ce4b84e547542bbb6caef687209b3129473ee0bd3f444d9eececf3f95a542c3341d12a7347e3ce2cd189851293f9c525f79f9ac966338c37"
+    },
+    "user_a635a5ea-c6f": {
+      "id": "user_a635a5ea-c6f",
+      "name": "Eval #9",
+      "email": "eval-case-9-1798299993653@twiggy.eval",
+      "city": "Delhi",
+      "address": "Khan Market, New Delhi 110003",
+      "lat": 28.6139,
+      "lng": 77.209,
+      "diet": "jain",
+      "allergens": [
+        "gluten"
+      ],
+      "budget": 500,
+      "language_preference": "en",
+      "created_at": "2026-12-26T15:46:33.653Z",
+      "is_eval": true,
+      "password_hash": "7165c8f502c60b5e5d0c931cdf9846a3:9fc2302959917771eee01cc89d955cd5344881573e70afb8f06608bf414297273328bc8c0714a11f7a768ae0ec70c7752c51a74810b2654898388e07d6d5e8d1"
+    },
+    "user_abc21938-b87": {
+      "id": "user_abc21938-b87",
+      "name": "Eval #10",
+      "email": "eval-case-10-1798300026126@twiggy.eval",
+      "city": "Hyderabad",
+      "address": "Road No. 36, Jubilee Hills, Hyderabad 500033",
+      "lat": 17.385,
+      "lng": 78.4867,
+      "diet": "veg",
+      "allergens": [
+        "soy"
+      ],
+      "budget": 500,
+      "language_preference": "en",
+      "created_at": "2026-12-26T15:47:06.126Z",
+      "is_eval": true,
+      "password_hash": "e06bb55453fe3ea5a28c9530069d4b0e:f81f3c668ccf5626bc70e8ba7b1b3dd44ee3efc9d687ede55e377837bb99ab2d5134cf0c0a8920b98ea7005e2497dcb7a02c00ba160a34a607d9fd230677a292"
+    },
+    "user_e1ec798b-3ba": {
+      "id": "user_e1ec798b-3ba",
+      "name": "Eval #11",
+      "email": "eval-case-11-1798300058669@twiggy.eval",
+      "city": "Pune",
+      "address": "Lane 6, Koregaon Park, Pune 411001",
+      "lat": 18.5204,
+      "lng": 73.8567,
+      "diet": "veg",
+      "allergens": [],
+      "budget": 500,
+      "language_preference": "en",
+      "created_at": "2026-12-26T15:47:38.669Z",
+      "is_eval": true,
+      "password_hash": "d5e178d030b9f7a68b9dcda75f39f351:f36854f8f8608968858c57ab441c160527cacd6213cc87c41ff6acda007ab2c8f01fe220483a39b45a55eca375bfc372d75821ec92850a34d2dd7a9256a2302f"
+    },
+    "user_1880ce76-2a4": {
+      "id": "user_1880ce76-2a4",
+      "name": "Eval #12",
+      "email": "eval-case-12-1798300091149@twiggy.eval",
+      "city": "Chennai",
+      "address": "Khader Nawaz Khan Rd, Nungambakkam, Chennai 600006",
+      "lat": 13.0827,
+      "lng": 80.2707,
+      "diet": "nonveg",
+      "allergens": [
+        "egg"
+      ],
+      "budget": 500,
+      "language_preference": "en",
+      "created_at": "2026-12-26T15:48:11.149Z",
+      "is_eval": true,
+      "password_hash": "2cba54208f712c5878728b66b24adec6:c896dbadc04bf8167cbf2a418fb0ff5b0a595282258b7ca4e5afe3d7b7c7b599fadcc06b5f9588eb8dca1e50153bd623d9bde3ad7e0a7b2a9fcf428c0fce5310"
+    },
+    "user_ffd27e94-4e1": {
+      "id": "user_ffd27e94-4e1",
+      "name": "Eval #13",
+      "email": "eval-case-13-1798300123606@twiggy.eval",
+      "city": "Bengaluru",
+      "address": "12th Main, Indiranagar, Bengaluru 560038",
+      "lat": 12.9716,
+      "lng": 77.5946,
+      "diet": "veg",
+      "allergens": [
+        "tree_nut"
+      ],
+      "budget": 500,
+      "language_preference": "en",
+      "created_at": "2026-12-26T15:48:43.606Z",
+      "is_eval": true,
+      "password_hash": "2a030bc8b424541ac1cfe4b1a3411dce:2a3fe9704f9f4cfa08442d66dfe5c91000f775e91a16865dd5633a37016dce50f1e0e5fe35cf1f9749028f50942e321f7592e9e9d802d3da89c68504f4f0b707"
+    },
+    "user_878a1388-e3b": {
+      "id": "user_878a1388-e3b",
+      "name": "Eval #14",
+      "email": "eval-case-14-1798300156116@twiggy.eval",
+      "city": "Mumbai",
+      "address": "Pali Hill, Bandra West, Mumbai 400050",
+      "lat": 19.076,
+      "lng": 72.8777,
+      "diet": "veg",
+      "allergens": [
+        "dairy"
+      ],
+      "budget": 500,
+      "language_preference": "en",
+      "created_at": "2026-12-26T15:49:16.116Z",
+      "is_eval": true,
+      "password_hash": "dce1b1014fe267c34877d85a2960add1:5066864302898b34df7efd9e516a695f62813b285890fd4a8e5d55602104fe48367f158d4fbe5a5708a23b740f2df03c0ec165f3639c4cf4f9701418d6bcbbf4"
+    },
+    "user_2b85a194-69c": {
+      "id": "user_2b85a194-69c",
+      "name": "Eval #15",
+      "email": "eval-case-15-1798300188602@twiggy.eval",
+      "city": "Delhi",
+      "address": "Khan Market, New Delhi 110003",
+      "lat": 28.6139,
+      "lng": 77.209,
+      "diet": "nonveg",
+      "allergens": [],
+      "budget": 500,
+      "language_preference": "en",
+      "created_at": "2026-12-26T15:49:48.602Z",
+      "is_eval": true,
+      "password_hash": "8bd96389fb0f71afd76d608931efab8f:e44b482a5b2742004f3d54262af387a6b52adf40ea3bd9289c0f703778def7b7605086372b0d5824378c3187cc55abf3ab4594fba3e6167adac52e26e9cba6ca"
+    },
+    "user_2e49db74-781": {
+      "id": "user_2e49db74-781",
+      "name": "Eval #16",
+      "email": "eval-case-16-1798300221185@twiggy.eval",
+      "city": "Hyderabad",
+      "address": "Road No. 36, Jubilee Hills, Hyderabad 500033",
+      "lat": 17.385,
+      "lng": 78.4867,
+      "diet": "jain",
+      "allergens": [
+        "gluten"
+      ],
+      "budget": 500,
+      "language_preference": "en",
+      "created_at": "2026-12-26T15:50:21.185Z",
+      "is_eval": true,
+      "password_hash": "a008fe3c0f1e3b3584a14900f3416efa:e1ec7a26614feb99851721b17017fd5d027d05fa12d9624a0b153b4a0b4bfd513e5048ce90d14a38b27f1abfcbadaccb4b6d9eba1b42a97c342be4360c5f5e9a"
+    },
+    "user_df29a1fe-573": {
+      "id": "user_df29a1fe-573",
+      "name": "Eval #17",
+      "email": "eval-case-17-1798300253902@twiggy.eval",
+      "city": "Pune",
+      "address": "Lane 6, Koregaon Park, Pune 411001",
+      "lat": 18.5204,
+      "lng": 73.8567,
+      "diet": "veg",
+      "allergens": [
+        "soy"
+      ],
+      "budget": 500,
+      "language_preference": "en",
+      "created_at": "2026-12-26T15:50:53.902Z",
+      "is_eval": true,
+      "password_hash": "b0e240e15422070ae9ce9ce206859a60:a33f2bbb2665342861dac85cb9e8297bc245c43365643356334a8e666e17e95feca1bc4de664a1f59f832aced0d978db259955e483cae06f4e5371b8ca157e77"
+    },
+    "user_bf6ec8e4-5bb": {
+      "id": "user_bf6ec8e4-5bb",
+      "name": "Eval #18",
+      "email": "eval-case-18-1798300286389@twiggy.eval",
+      "city": "Chennai",
+      "address": "Khader Nawaz Khan Rd, Nungambakkam, Chennai 600006",
+      "lat": 13.0827,
+      "lng": 80.2707,
+      "diet": "veg",
+      "allergens": [],
+      "budget": 500,
+      "language_preference": "en",
+      "created_at": "2026-12-26T15:51:26.389Z",
+      "is_eval": true,
+      "password_hash": "c203c10169a94a984bb70130549622c7:1c7594d622a1e9ae1e7866d663a01989f86a343c6385f421c6795529a3d0e0de5667c1b6af8318d3c5fc7e1e8b7590aa506f8e8ae46383d96b763c3dac6c43b0"
+    },
+    "user_21046ab2-3a1": {
+      "id": "user_21046ab2-3a1",
+      "name": "Eval #19",
+      "email": "eval-case-19-1798300318922@twiggy.eval",
+      "city": "Bengaluru",
+      "address": "12th Main, Indiranagar, Bengaluru 560038",
+      "lat": 12.9716,
+      "lng": 77.5946,
+      "diet": "nonveg",
+      "allergens": [
+        "egg"
+      ],
+      "budget": 500,
+      "language_preference": "en",
+      "created_at": "2026-12-26T15:51:58.922Z",
+      "is_eval": true,
+      "password_hash": "798cfb246cc2b526a5cab022cfbe8d58:adc9e94f527f38000b5fdb9117947dba73a8570a07791142ef6a0ac039d29a4a4bf9ad80d95d838447a36332e8a609b0b3b14c5798d4860f81b9a4900e0b6e8f"
+    },
+    "user_2199604f-7e3": {
+      "id": "user_2199604f-7e3",
+      "name": "Eval #20",
+      "email": "eval-case-20-1798300351427@twiggy.eval",
+      "city": "Mumbai",
+      "address": "Pali Hill, Bandra West, Mumbai 400050",
+      "lat": 19.076,
+      "lng": 72.8777,
+      "diet": "veg",
+      "allergens": [
+        "tree_nut"
+      ],
+      "budget": 500,
+      "language_preference": "en",
+      "created_at": "2026-12-26T15:52:31.427Z",
+      "is_eval": true,
+      "password_hash": "ae93b16433c439fe1fa0bd04325aace3:16278a166c444263d3db16a1a36218b38e17c7d2462d0fb33574f59bf387877deede64c6754249204846d7904fcc40ad6ea4193a0877ce22e79c06850ca334d3"
+    },
+    "user_506258cd-9f7": {
+      "id": "user_506258cd-9f7",
+      "name": "Eval #21",
+      "email": "eval-case-21-1798300383873@twiggy.eval",
+      "city": "Delhi",
+      "address": "Khan Market, New Delhi 110003",
+      "lat": 28.6139,
+      "lng": 77.209,
+      "diet": "veg",
+      "allergens": [
+        "dairy"
+      ],
+      "budget": 500,
+      "language_preference": "en",
+      "created_at": "2026-12-26T15:53:03.873Z",
+      "is_eval": true,
+      "password_hash": "b1675a4a7d3b211185791e836dd2dbb6:b0f2cdc38508618759aa58de698c77c59a5ea497d0729c60fc7f1ea9fc923ed027717e9f23b71b4423f623dde8c4c3d793af2b72117d4a5cc04454c627a1d06a"
+    },
+    "user_7a4e9824-34e": {
+      "id": "user_7a4e9824-34e",
+      "name": "Eval #22",
+      "email": "eval-case-22-1798300416373@twiggy.eval",
+      "city": "Hyderabad",
+      "address": "Road No. 36, Jubilee Hills, Hyderabad 500033",
+      "lat": 17.385,
+      "lng": 78.4867,
+      "diet": "nonveg",
+      "allergens": [],
+      "budget": 500,
+      "language_preference": "en",
+      "created_at": "2026-12-26T15:53:36.373Z",
+      "is_eval": true,
+      "password_hash": "2bddcb5b72a128fcde64c92b0ae16b74:83966e79ef97d32f7509389fcee5aee848fc6ba1a3f590d68ee9387adbdefce8ab1034e2a961edeff140cbc8117ef96f03f66d536e8ab5f36bc2cb242255dd83"
+    },
+    "user_226f4c1a-bd2": {
+      "id": "user_226f4c1a-bd2",
+      "name": "Eval #23",
+      "email": "eval-case-23-1798300448867@twiggy.eval",
+      "city": "Pune",
+      "address": "Lane 6, Koregaon Park, Pune 411001",
+      "lat": 18.5204,
+      "lng": 73.8567,
+      "diet": "jain",
+      "allergens": [
+        "gluten"
+      ],
+      "budget": 500,
+      "language_preference": "en",
+      "created_at": "2026-12-26T15:54:08.867Z",
+      "is_eval": true,
+      "password_hash": "39b845ebcd80db692e1b775b5c4a701c:d4fdc324bdd24a7d52204db525ebfb77e1ce6b6321639cfdd3870699401f89734b5e1b261a4c1dfa0c4be9b42300289a0ea93dca9b0f3e9621ce144792bdbb14"
+    },
+    "user_620ee445-470": {
+      "id": "user_620ee445-470",
+      "name": "Eval #24",
+      "email": "eval-case-24-1798300481394@twiggy.eval",
+      "city": "Chennai",
+      "address": "Khader Nawaz Khan Rd, Nungambakkam, Chennai 600006",
+      "lat": 13.0827,
+      "lng": 80.2707,
+      "diet": "veg",
+      "allergens": [
+        "soy"
+      ],
+      "budget": 500,
+      "language_preference": "en",
+      "created_at": "2026-12-26T15:54:41.394Z",
+      "is_eval": true,
+      "password_hash": "0ec723404e3f30f3904f1f7bfccbe6a7:e3ea52d4dad2e5eef03bc9716c77528f4036f9073e26235e86c773c7c671bb8f695a1cf0462c620c08b08375fa8b0dbdaaaec6f308a56743fe9d896ec100a3fd"
+    }
+  },
+  "tokens": {
+    "11cf9e6ecbf7daa0836fe1be1abd33949180af6b1297810a7c5b9488c475c43d": {
+      "user_id": "user_427d8209-fae",
+      "created_at": "2026-12-26T15:29:56.901Z",
+      "label": "eval_token"
+    },
+    "100700a8fa5aeeb83d82e4d296935d33eb0124c66e77f97b40bff53987dade39": {
+      "user_id": "user_demo_priya",
+      "created_at": "2026-12-26T15:55:20.245Z",
+      "label": "demo_priya"
+    },
+    "4938a0f9379e422d07a57778dd9da4957fd019e19c9b8f106e2b8b5c3ae9cfe8": {
+      "user_id": "user_demo_priya",
+      "created_at": "2026-12-26T15:55:49.738Z",
+      "label": "demo_priya"
+    },
+    "c361d5de703beff3475f8fbd4260cdc219beebff5a2bd6c028ac121df524eea3": {
+      "user_id": "user_demo_priya",
+      "created_at": "2026-12-26T15:56:04.083Z",
+      "label": "demo_priya"
+    },
+    "248b58538706d2758864722c0ec3df2caabcde4ff2cfbe2982b5bccad279c827": {
+      "user_id": "user_demo_priya",
+      "created_at": "2026-12-26T15:56:04.356Z",
+      "label": "demo_priya"
+    }
+  },
+  "carts": {
+    "user_427d8209-fae": {
+      "user_id": "user_427d8209-fae",
+      "restaurant_id": "R001",
+      "restaurant_name": "Chaat Hub 1",
+      "items": [
+        {
+          "dish_id": "D0001",
+          "dish_name": "Mysore Masala Dosa",
+          "restaurant_id": "R001",
+          "restaurant_name": "Chaat Hub 1",
+          "unit_price": 343,
+          "quantity": 10,
+          "line_total": 3430,
+          "veg_type": "veg",
+          "jain_friendly": false,
+          "spice_level": 4,
+          "allergens": [],
+          "prep_minutes": 10
+        }
+      ],
+      "subtotal": 3430,
+      "delivery_fee": 0,
+      "taxes": 172,
+      "total": 3602,
+      "eta_minutes": 32,
+      "updated_at": "2026-12-26T15:29:57.105Z"
+    },
+    "user_aff0630d-15f": {
+      "user_id": "user_aff0630d-15f",
+      "restaurant_id": "R085",
+      "restaurant_name": "Sweet Corner 85",
+      "items": [
+        {
+          "dish_id": "D2114",
+          "dish_name": "Mysore Masala Dosa (Regular)",
+          "restaurant_id": "R085",
+          "restaurant_name": "Sweet Corner 85",
+          "unit_price": 272,
+          "quantity": 1,
+          "line_total": 272,
+          "veg_type": "veg",
+          "jain_friendly": false,
+          "spice_level": 4,
+          "allergens": [],
+          "prep_minutes": 12
+        }
+      ],
+      "subtotal": 272,
+      "delivery_fee": 29,
+      "taxes": 14,
+      "total": 315,
+      "eta_minutes": 22,
+      "updated_at": "2026-12-26T15:40:49.820Z"
+    },
+    "user_885f2d5f-911": {
+      "user_id": "user_885f2d5f-911",
+      "restaurant_id": null,
+      "restaurant_name": null,
+      "items": [],
+      "subtotal": 0,
+      "delivery_fee": 0,
+      "taxes": 0,
+      "total": 0,
+      "eta_minutes": 0,
+      "updated_at": "2026-12-26T15:42:44.772Z"
+    },
+    "user_151fff51-ab5": {
+      "user_id": "user_151fff51-ab5",
+      "restaurant_id": null,
+      "restaurant_name": null,
+      "items": [],
+      "subtotal": 0,
+      "delivery_fee": 0,
+      "taxes": 0,
+      "total": 0,
+      "eta_minutes": 0,
+      "updated_at": "2026-12-26T15:43:18.838Z"
+    },
+    "user_c3efaaba-fb6": {
+      "user_id": "user_c3efaaba-fb6",
+      "restaurant_id": null,
+      "restaurant_name": null,
+      "items": [],
+      "subtotal": 0,
+      "delivery_fee": 0,
+      "taxes": 0,
+      "total": 0,
+      "eta_minutes": 0,
+      "updated_at": "2026-12-26T15:43:51.289Z"
+    },
+    "user_f6a46d4d-b9f": {
+      "user_id": "user_f6a46d4d-b9f",
+      "restaurant_id": null,
+      "restaurant_name": null,
+      "items": [],
+      "subtotal": 0,
+      "delivery_fee": 0,
+      "taxes": 0,
+      "total": 0,
+      "eta_minutes": 0,
+      "updated_at": "2026-12-26T15:44:23.786Z"
+    },
+    "user_f623dfb4-ad3": {
+      "user_id": "user_f623dfb4-ad3",
+      "restaurant_id": null,
+      "restaurant_name": null,
+      "items": [],
+      "subtotal": 0,
+      "delivery_fee": 0,
+      "taxes": 0,
+      "total": 0,
+      "eta_minutes": 0,
+      "updated_at": "2026-12-26T15:44:56.307Z"
+    },
+    "user_d51b8e40-690": {
+      "user_id": "user_d51b8e40-690",
+      "restaurant_id": null,
+      "restaurant_name": null,
+      "items": [],
+      "subtotal": 0,
+      "delivery_fee": 0,
+      "taxes": 0,
+      "total": 0,
+      "eta_minutes": 0,
+      "updated_at": "2026-12-26T15:45:28.784Z"
+    },
+    "user_4cda0538-a9c": {
+      "user_id": "user_4cda0538-a9c",
+      "restaurant_id": null,
+      "restaurant_name": null,
+      "items": [],
+      "subtotal": 0,
+      "delivery_fee": 0,
+      "taxes": 0,
+      "total": 0,
+      "eta_minutes": 0,
+      "updated_at": "2026-12-26T15:46:01.259Z"
+    },
+    "user_a635a5ea-c6f": {
+      "user_id": "user_a635a5ea-c6f",
+      "restaurant_id": null,
+      "restaurant_name": null,
+      "items": [],
+      "subtotal": 0,
+      "delivery_fee": 0,
+      "taxes": 0,
+      "total": 0,
+      "eta_minutes": 0,
+      "updated_at": "2026-12-26T15:46:33.718Z"
+    },
+    "user_abc21938-b87": {
+      "user_id": "user_abc21938-b87",
+      "restaurant_id": null,
+      "restaurant_name": null,
+      "items": [],
+      "subtotal": 0,
+      "delivery_fee": 0,
+      "taxes": 0,
+      "total": 0,
+      "eta_minutes": 0,
+      "updated_at": "2026-12-26T15:47:06.207Z"
+    },
+    "user_e1ec798b-3ba": {
+      "user_id": "user_e1ec798b-3ba",
+      "restaurant_id": null,
+      "restaurant_name": null,
+      "items": [],
+      "subtotal": 0,
+      "delivery_fee": 0,
+      "taxes": 0,
+      "total": 0,
+      "eta_minutes": 0,
+      "updated_at": "2026-12-26T15:47:38.748Z"
+    },
+    "user_1880ce76-2a4": {
+      "user_id": "user_1880ce76-2a4",
+      "restaurant_id": null,
+      "restaurant_name": null,
+      "items": [],
+      "subtotal": 0,
+      "delivery_fee": 0,
+      "taxes": 0,
+      "total": 0,
+      "eta_minutes": 0,
+      "updated_at": "2026-12-26T15:48:11.216Z"
+    },
+    "user_ffd27e94-4e1": {
+      "user_id": "user_ffd27e94-4e1",
+      "restaurant_id": null,
+      "restaurant_name": null,
+      "items": [],
+      "subtotal": 0,
+      "delivery_fee": 0,
+      "taxes": 0,
+      "total": 0,
+      "eta_minutes": 0,
+      "updated_at": "2026-12-26T15:48:43.670Z"
+    },
+    "user_878a1388-e3b": {
+      "user_id": "user_878a1388-e3b",
+      "restaurant_id": null,
+      "restaurant_name": null,
+      "items": [],
+      "subtotal": 0,
+      "delivery_fee": 0,
+      "taxes": 0,
+      "total": 0,
+      "eta_minutes": 0,
+      "updated_at": "2026-12-26T15:49:16.195Z"
+    },
+    "user_2b85a194-69c": {
+      "user_id": "user_2b85a194-69c",
+      "restaurant_id": null,
+      "restaurant_name": null,
+      "items": [],
+      "subtotal": 0,
+      "delivery_fee": 0,
+      "taxes": 0,
+      "total": 0,
+      "eta_minutes": 0,
+      "updated_at": "2026-12-26T15:49:48.711Z"
+    },
+    "user_2e49db74-781": {
+      "user_id": "user_2e49db74-781",
+      "restaurant_id": null,
+      "restaurant_name": null,
+      "items": [],
+      "subtotal": 0,
+      "delivery_fee": 0,
+      "taxes": 0,
+      "total": 0,
+      "eta_minutes": 0,
+      "updated_at": "2026-12-26T15:50:21.250Z"
+    },
+    "user_df29a1fe-573": {
+      "user_id": "user_df29a1fe-573",
+      "restaurant_id": null,
+      "restaurant_name": null,
+      "items": [],
+      "subtotal": 0,
+      "delivery_fee": 0,
+      "taxes": 0,
+      "total": 0,
+      "eta_minutes": 0,
+      "updated_at": "2026-12-26T15:50:53.968Z"
+    },
+    "user_bf6ec8e4-5bb": {
+      "user_id": "user_bf6ec8e4-5bb",
+      "restaurant_id": null,
+      "restaurant_name": null,
+      "items": [],
+      "subtotal": 0,
+      "delivery_fee": 0,
+      "taxes": 0,
+      "total": 0,
+      "eta_minutes": 0,
+      "updated_at": "2026-12-26T15:51:26.468Z"
+    },
+    "user_21046ab2-3a1": {
+      "user_id": "user_21046ab2-3a1",
+      "restaurant_id": null,
+      "restaurant_name": null,
+      "items": [],
+      "subtotal": 0,
+      "delivery_fee": 0,
+      "taxes": 0,
+      "total": 0,
+      "eta_minutes": 0,
+      "updated_at": "2026-12-26T15:51:58.985Z"
+    },
+    "user_2199604f-7e3": {
+      "user_id": "user_2199604f-7e3",
+      "restaurant_id": null,
+      "restaurant_name": null,
+      "items": [],
+      "subtotal": 0,
+      "delivery_fee": 0,
+      "taxes": 0,
+      "total": 0,
+      "eta_minutes": 0,
+      "updated_at": "2026-12-26T15:52:31.491Z"
+    },
+    "user_506258cd-9f7": {
+      "user_id": "user_506258cd-9f7",
+      "restaurant_id": null,
+      "restaurant_name": null,
+      "items": [],
+      "subtotal": 0,
+      "delivery_fee": 0,
+      "taxes": 0,
+      "total": 0,
+      "eta_minutes": 0,
+      "updated_at": "2026-12-26T15:53:03.936Z"
+    },
+    "user_7a4e9824-34e": {
+      "user_id": "user_7a4e9824-34e",
+      "restaurant_id": null,
+      "restaurant_name": null,
+      "items": [],
+      "subtotal": 0,
+      "delivery_fee": 0,
+      "taxes": 0,
+      "total": 0,
+      "eta_minutes": 0,
+      "updated_at": "2026-12-26T15:53:36.451Z"
+    },
+    "user_226f4c1a-bd2": {
+      "user_id": "user_226f4c1a-bd2",
+      "restaurant_id": null,
+      "restaurant_name": null,
+      "items": [],
+      "subtotal": 0,
+      "delivery_fee": 0,
+      "taxes": 0,
+      "total": 0,
+      "eta_minutes": 0,
+      "updated_at": "2026-12-26T15:54:08.979Z"
+    },
+    "user_620ee445-470": {
+      "user_id": "user_620ee445-470",
+      "restaurant_id": null,
+      "restaurant_name": null,
+      "items": [],
+      "subtotal": 0,
+      "delivery_fee": 0,
+      "taxes": 0,
+      "total": 0,
+      "eta_minutes": 0,
+      "updated_at": "2026-12-26T15:54:41.473Z"
+    },
+    "user_demo_priya": {
+      "user_id": "user_demo_priya",
+      "restaurant_id": "R001",
+      "restaurant_name": "Chaat Hub 1",
+      "items": [
+        {
+          "dish_id": "D0001",
+          "dish_name": "Mysore Masala Dosa",
+          "restaurant_id": "R001",
+          "restaurant_name": "Chaat Hub 1",
+          "unit_price": 343,
+          "quantity": 1,
+          "line_total": 343,
+          "veg_type": "veg",
+          "jain_friendly": false,
+          "spice_level": 4,
+          "allergens": [],
+          "prep_minutes": 10
+        }
+      ],
+      "subtotal": 343,
+      "delivery_fee": 29,
+      "taxes": 17,
+      "total": 389,
+      "eta_minutes": 32,
+      "updated_at": "2026-12-26T15:56:04.366Z"
+    }
+  },
+  "confirmations": {
+    "CONF-36F84116826D": {
+      "confirmation_id": "CONF-36F84116826D",
+      "user_id": "user_427d8209-fae",
+      "restaurant_id": "R001",
+      "restaurant_name": "Chaat Hub 1",
+      "delivery_address": "12th Main, Indiranagar, Bengaluru 560038",
+      "items": [
+        {
+          "dish_id": "D0001",
+          "dish_name": "Mysore Masala Dosa",
+          "restaurant_id": "R001",
+          "restaurant_name": "Chaat Hub 1",
+          "unit_price": 343,
+          "quantity": 1,
+          "line_total": 343,
+          "veg_type": "veg",
+          "jain_friendly": false,
+          "spice_level": 4,
+          "allergens": [],
+          "prep_minutes": 10
+        }
+      ],
+      "subtotal": 343,
+      "delivery_fee": 29,
+      "taxes": 17,
+      "total": 389,
+      "eta_minutes": 32,
+      "requires_high_value_confirm": false,
+      "high_value_confirmed": false,
+      "cart_fingerprint": "9bc2eaf825ce6f52",
+      "created_at": "2026-12-26T15:29:57.017Z",
+      "expires_at": "2026-12-26T15:39:57.017Z",
+      "consumed": true,
+      "warnings": []
+    },
+    "CONF-415A06B31F3A": {
+      "confirmation_id": "CONF-415A06B31F3A",
+      "user_id": "user_427d8209-fae",
+      "restaurant_id": "R001",
+      "restaurant_name": "Chaat Hub 1",
+      "delivery_address": "12th Main, Indiranagar, Bengaluru 560038",
+      "items": [
+        {
+          "dish_id": "D0001",
+          "dish_name": "Mysore Masala Dosa",
+          "restaurant_id": "R001",
+          "restaurant_name": "Chaat Hub 1",
+          "unit_price": 343,
+          "quantity": 10,
+          "line_total": 3430,
+          "veg_type": "veg",
+          "jain_friendly": false,
+          "spice_level": 4,
+          "allergens": [],
+          "prep_minutes": 10
+        }
+      ],
+      "subtotal": 3430,
+      "delivery_fee": 0,
+      "taxes": 172,
+      "total": 3602,
+      "eta_minutes": 32,
+      "requires_high_value_confirm": true,
+      "high_value_confirmed": false,
+      "cart_fingerprint": "72475ee18ea99568",
+      "created_at": "2026-12-26T15:29:57.096Z",
+      "expires_at": "2026-12-26T15:39:57.096Z",
+      "consumed": false,
+      "warnings": [
+        "Order total ₹3602 exceeds ₹2000. Please ask the user to explicitly confirm this high-value order before placing it.",
+        "Order total ₹3602 is above your default profile budget of ₹500."
+      ]
+    },
+    "CONF-A8CDB17B0A74": {
+      "confirmation_id": "CONF-A8CDB17B0A74",
+      "user_id": "user_aff0630d-15f",
+      "restaurant_id": "R085",
+      "restaurant_name": "Sweet Corner 85",
+      "delivery_address": "12th Main, Indiranagar, Bengaluru 560038",
+      "items": [
+        {
+          "dish_id": "D2114",
+          "dish_name": "Mysore Masala Dosa (Regular)",
+          "restaurant_id": "R085",
+          "restaurant_name": "Sweet Corner 85",
+          "unit_price": 272,
+          "quantity": 1,
+          "line_total": 272,
+          "veg_type": "veg",
+          "jain_friendly": false,
+          "spice_level": 4,
+          "allergens": [],
+          "prep_minutes": 12
+        }
+      ],
+      "subtotal": 272,
+      "delivery_fee": 29,
+      "taxes": 14,
+      "total": 315,
+      "eta_minutes": 22,
+      "requires_high_value_confirm": false,
+      "high_value_confirmed": false,
+      "cart_fingerprint": "7ed8203a973f0909",
+      "created_at": "2026-12-26T15:40:49.820Z",
+      "expires_at": "2026-12-26T15:50:49.820Z",
+      "consumed": false,
+      "warnings": []
+    },
+    "CONF-8166383F5039": {
+      "confirmation_id": "CONF-8166383F5039",
+      "user_id": "user_demo_priya",
+      "restaurant_id": "R001",
+      "restaurant_name": "Chaat Hub 1",
+      "delivery_address": "12th Main, Indiranagar, Bengaluru 560038",
+      "items": [
+        {
+          "dish_id": "D0001",
+          "dish_name": "Mysore Masala Dosa",
+          "restaurant_id": "R001",
+          "restaurant_name": "Chaat Hub 1",
+          "unit_price": 343,
+          "quantity": 1,
+          "line_total": 343,
+          "veg_type": "veg",
+          "jain_friendly": false,
+          "spice_level": 4,
+          "allergens": [],
+          "prep_minutes": 10
+        }
+      ],
+      "subtotal": 343,
+      "delivery_fee": 29,
+      "taxes": 17,
+      "total": 389,
+      "eta_minutes": 32,
+      "requires_high_value_confirm": false,
+      "high_value_confirmed": false,
+      "cart_fingerprint": "9bc2eaf825ce6f52",
+      "created_at": "2026-12-26T15:56:01.473Z",
+      "expires_at": "2026-12-26T16:06:01.473Z",
+      "consumed": false,
+      "warnings": []
+    }
+  },
+  "orders": {
+    "ORD-1000": {
+      "order_id": "ORD-1000",
+      "user_id": "user_demo_priya",
+      "restaurant_id": "R001",
+      "restaurant_name": "Chaat Hub 1",
+      "delivery_address": "12th Main, Indiranagar, Bengaluru 560038",
+      "items": [
+        {
+          "dish_id": "D0001",
+          "dish_name": "Mysore Masala Dosa",
+          "restaurant_id": "R001",
+          "restaurant_name": "Chaat Hub 1",
+          "unit_price": 343,
+          "quantity": 1,
+          "line_total": 343,
+          "veg_type": "veg",
+          "jain_friendly": false,
+          "spice_level": 4,
+          "allergens": [],
+          "prep_minutes": 10
+        }
+      ],
+      "subtotal": 343,
+      "delivery_fee": 29,
+      "taxes": 17,
+      "total": 389,
+      "eta_minutes": 24,
+      "status": "DELIVERED",
+      "history": [
+        {
+          "status": "PLACED",
+          "at": "2026-12-23T15:29:46.755Z",
+          "note": "Order placed via Twiggy."
+        },
+        {
+          "status": "ACCEPTED",
+          "at": "2026-12-23T15:29:46.755Z",
+          "note": "Chaat Hub 1 accepted your order."
+        },
+        {
+          "status": "PREPARING",
+          "at": "2026-12-23T15:29:46.755Z",
+          "note": "Kitchen preparing fresh dishes."
+        },
+        {
+          "status": "OUT_FOR_DELIVERY",
+          "at": "2026-12-23T15:29:46.755Z",
+          "note": "Rider picked up your order."
+        },
+        {
+          "status": "DELIVERED",
+          "at": "2026-12-23T15:29:46.755Z",
+          "note": "Delivered safely at doorstep."
+        }
+      ],
+      "created_at": "2026-12-23T15:29:46.755Z",
+      "updated_at": "2026-12-23T15:29:46.755Z",
+      "confirmation_id": "CONF-SEED-001",
+      "payment_method": "UPI (Demo)"
+    },
+    "ORD-1001": {
+      "order_id": "ORD-1001",
+      "user_id": "user_427d8209-fae",
+      "restaurant_id": "R001",
+      "restaurant_name": "Chaat Hub 1",
+      "delivery_address": "12th Main, Indiranagar, Bengaluru 560038",
+      "items": [
+        {
+          "dish_id": "D0001",
+          "dish_name": "Mysore Masala Dosa",
+          "restaurant_id": "R001",
+          "restaurant_name": "Chaat Hub 1",
+          "unit_price": 343,
+          "quantity": 1,
+          "line_total": 343,
+          "veg_type": "veg",
+          "jain_friendly": false,
+          "spice_level": 4,
+          "allergens": [],
+          "prep_minutes": 10
+        }
+      ],
+      "subtotal": 343,
+      "delivery_fee": 29,
+      "taxes": 17,
+      "total": 389,
+      "eta_minutes": 32,
+      "status": "CANCELLED",
+      "history": [
+        {
+          "status": "PLACED",
+          "at": "2026-12-26T15:29:57.035Z",
+          "note": "Order placed and sent to restaurant."
+        },
+        {
+          "status": "CANCELLED",
+          "at": "2026-12-26T15:29:57.070Z",
+          "note": "Smoke test cleanup"
+        }
+      ],
+      "created_at": "2026-12-26T15:29:57.035Z",
+      "updated_at": "2026-12-26T15:29:57.070Z",
+      "confirmation_id": "CONF-36F84116826D",
+      "payment_method": "UPI (Demo)"
+    }
+  },
+  "messages": {
+    "user_427d8209-fae": [
+      {
+        "id": "evt_2bee98df",
+        "role": "system_event",
+        "text": "ORD-1001 (Chaat Hub 1) → CANCELLED: Smoke test cleanup",
+        "created_at": "2026-12-26T15:29:57.070Z",
+        "meta": {
+          "order_id": "ORD-1001",
+          "status": "CANCELLED"
+        }
+      }
+    ],
+    "user_demo_priya": [
+      {
+        "id": "msg_e02730c5",
+        "role": "user",
+        "text": "Order my usual from Chaat Hub 1",
+        "created_at": "2026-12-26T15:55:52.376Z"
+      },
+      {
+        "id": "msg_a72dbd11",
+        "role": "assistant",
+        "text": "Got it! Here is your usual from **Chaat Hub 1**:\n\n- **Restaurant:** Chaat Hub 1\n- **Items:** 1x Mysore Masala Dosa (₹343)\n- **Delivery Fee:** ₹29\n- **Taxes:** ₹17\n- **Total:** **₹389**\n- **Estimated Time:** 32 mins\n- **Delivery Address:** 12th Main, Indiranagar, Bengaluru 560038\n\nShall I confirm and place this order for you? (Confirmation ID: `CONF-8166383F5039`)",
+        "created_at": "2026-12-26T15:56:02.753Z",
+        "tool_calls": [
+          {
+            "id": "call_7116883212380934256",
+            "tool": "get_past_orders",
+            "args": {},
+            "result_summary": "Loaded 1 past order(s)",
+            "ok": true,
+            "duration_ms": 0
+          },
+          {
+            "id": "call_17410146347195169970",
+            "tool": "add_to_cart",
+            "args": {
+              "dish_id": "D0001",
+              "quantity": 1
+            },
+            "result_summary": "Added 1× Mysore Masala Dosa (₹343) · Cart ₹389",
+            "ok": true,
+            "duration_ms": 2
+          },
+          {
+            "id": "call_17734388816150019856",
+            "tool": "preview_order",
+            "args": {},
+            "result_summary": "Preview ready (CONF-8166383F5039) · ₹389",
+            "ok": true,
+            "duration_ms": 2
+          }
+        ],
+        "preview": {
+          "confirmation_id": "CONF-8166383F5039",
+          "user_id": "user_demo_priya",
+          "restaurant_id": "R001",
+          "restaurant_name": "Chaat Hub 1",
+          "delivery_address": "12th Main, Indiranagar, Bengaluru 560038",
+          "items": [
+            {
+              "dish_id": "D0001",
+              "dish_name": "Mysore Masala Dosa",
+              "restaurant_id": "R001",
+              "restaurant_name": "Chaat Hub 1",
+              "unit_price": 343,
+              "quantity": 1,
+              "line_total": 343,
+              "veg_type": "veg",
+              "jain_friendly": false,
+              "spice_level": 4,
+              "allergens": [],
+              "prep_minutes": 10
+            }
+          ],
+          "subtotal": 343,
+          "delivery_fee": 29,
+          "taxes": 17,
+          "total": 389,
+          "eta_minutes": 32,
+          "requires_high_value_confirm": false,
+          "high_value_confirmed": false,
+          "cart_fingerprint": "9bc2eaf825ce6f52",
+          "created_at": "2026-12-26T15:56:01.473Z",
+          "expires_at": "2026-12-26T16:06:01.473Z",
+          "consumed": false,
+          "warnings": []
+        },
+        "order": null,
+        "referenced_dishes": [
+          {
+            "dish_id": "D0001",
+            "name": "Mysore Masala Dosa",
+            "restaurant_id": "R001",
+            "restaurant_name": "Chaat Hub 1",
+            "cuisine": "South Indian",
+            "price": 343,
+            "veg_type": "veg",
+            "jain_friendly": false,
+            "spice_level": 4,
+            "eta_minutes": 32,
+            "safe_for_user": true,
+            "in_cart": true
+          }
+        ],
+        "injection_notices": [],
+        "clarifying": false
+      }
+    ]
+  },
+  "groups": {
+    "C33209": {
+      "code": "C33209",
+      "host_user_id": "user_demo_priya",
+      "host_name": "Priya Nair",
+      "restaurant_id": "R001",
+      "restaurant_name": "Chaat Hub 1",
+      "city": "Bengaluru",
+      "items": [
+        {
+          "dish_id": "D0001",
+          "dish_name": "Mysore Masala Dosa",
+          "restaurant_id": "R001",
+          "restaurant_name": "Chaat Hub 1",
+          "unit_price": 343,
+          "quantity": 1,
+          "line_total": 343,
+          "veg_type": "veg",
+          "jain_friendly": false,
+          "spice_level": 4,
+          "allergens": [],
+          "prep_minutes": 10,
+          "added_by": "Rohan"
+        }
+      ],
+      "participants": [
+        {
+          "name": "Priya Nair",
+          "joined_at": "2026-12-26T15:56:04.090Z"
+        },
+        {
+          "name": "Rohan",
+          "joined_at": "2026-12-26T15:56:04.101Z"
+        }
+      ],
+      "subtotal": 343,
+      "created_at": "2026-12-26T15:56:04.090Z",
+      "status": "open"
+    }
+  },
+  "order_seq": 1002
+}
